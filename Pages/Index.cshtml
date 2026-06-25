@@ -1,0 +1,53 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Passport Document Extractor</h1>
+            <p class="lead">Extract and compare passport details with travel documents</p>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5>Extract Passport Master</h5>
+                </div>
+                <div class="card-body">
+                    <p>Upload passport images to extract and create master records</p>
+                    <a href="/Passport/ExtractPassport" class="btn btn-primary">Extract Passport</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5>Compare Documents</h5>
+                </div>
+                <div class="card-body">
+                    <p>Upload travel documents to compare with passport details</p>
+                    <a href="/Passport/CompareDocuments" class="btn btn-success">Compare Documents</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5>Projects</h5>
+                </div>
+                <div class="card-body">
+                    <p>View and manage all your passport extraction projects</p>
+                    <a href="/Passport/Projects" class="btn btn-info">View Projects</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

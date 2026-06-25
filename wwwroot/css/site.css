@@ -1,0 +1,80 @@
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+/* Provide sufficient space for fixed navbar. */
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  /* Margin bottom by footer height */
+  margin-bottom: 60px;
+  background-color: #f8f9fa;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+  /* Vertically center the text there */
+}
+
+/* Custom styles */
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 400px;
+  margin: 20px 0;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+.discrepancy-high {
+  background-color: #f8d7da;
+  border-left: 4px solid #dc3545;
+}
+
+.discrepancy-medium {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+}
+
+.discrepancy-low {
+  background-color: #d1ecf1;
+  border-left: 4px solid #17a2b8;
+}
+
+.upload-section {
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upload-section:hover {
+  background-color: #f0f0f0;
+}
+
+.table-responsive {
+  margin-top: 20px;
+}
